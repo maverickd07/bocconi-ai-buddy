@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="248" viewBox="0 0 1120 248" role="img" aria-labelledby="title">
+<title id="title">Bocconi AI Buddy — Campus questions with source citations</title>
+<defs><linearGradient id="navy" x2="1" y2=".3"><stop stop-color="#0b182c"/><stop offset="1" stop-color="#12354b"/></linearGradient>
+<linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="0" x2="540" y1="0" y2="35"><stop stop-color="#65baff" stop-opacity="0"/><stop offset=".34" stop-color="#66b9ff"/><stop offset="1" stop-color="#6ff2d2"/></linearGradient>
+<clipPath id="frame"><rect width="1120" height="248" rx="18"/></clipPath></defs>
+<g clip-path="url(#frame)"><rect width="1120" height="248" fill="url(#navy)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(622 0) scale(0.922 1)"><path d="M114 97 L238 58 362 177 238 216Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.28"/>
+<path d="M122.1 96.7 L246.1 53 370.1 167.2 246.1 211Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.317"/>
+<path d="M130.1 96.6 L254.1 48.1 378.1 157.5 254.1 206.1Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.354"/>
+<path d="M138.2 96.8 L262.2 43.5 386.2 148.2 262.2 201.5Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.392"/>
+<path d="M146.2 97.5 L270.2 39.4 394.2 139.3 270.2 197.4Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.429"/>
+<path d="M154.3 98.7 L278.3 35.8 402.3 130.9 278.3 193.8Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.466"/>
+<path d="M162.3 100.6 L286.3 32.9 410.3 123.2 286.3 190.9Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.503"/>
+<path d="M170.4 103.2 L294.4 30.8 418.4 116.3 294.4 188.8Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.541"/>
+<path d="M178.4 106.7 L302.4 29.4 426.4 110.2 302.4 187.4Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.578"/>
+<path d="M186.5 111 L310.5 29 434.5 105 310.5 187Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.615"/>
+<path d="M194.6 116.2 L318.6 29.4 442.6 100.7 318.6 187.4Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.652"/>
+<path d="M202.6 122.3 L326.6 30.7 450.6 97.2 326.6 188.7Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.689"/>
+<path d="M210.7 129.2 L334.7 32.9 458.7 94.5 334.7 190.9Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.727"/>
+<path d="M218.7 136.9 L342.7 35.8 466.7 92.7 342.7 193.8Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.764"/>
+<path d="M226.8 145.2 L350.8 39.3 474.8 91.4 350.8 197.3Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.801"/>
+<path d="M234.8 154.1 L358.8 43.5 482.8 90.8 358.8 201.5Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.838"/>
+<path d="M242.9 163.5 L366.9 48 490.9 90.6 366.9 206Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.876"/>
+<path d="M250.9 173.1 L374.9 52.9 498.9 90.7 374.9 210.9Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.913"/>
+<path d="M259 183 L383 58 507 91 383 216Z" stroke="url(#ink)" stroke-width="1.55" opacity="0.95"/></g>
+<g font-family="Helvetica, Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="50" y="59" font-size="16" font-weight="700" letter-spacing="3.6" fill="#79e4d3">BOCCONI × OPENAI</text>
+<text x="46" y="143" font-size="66" font-weight="700" letter-spacing="-2.3" fill="#f3f8ff">Bocconi AI Buddy</text>
+<text x="50" y="198" font-size="28" fill="#bdd5e9">Campus questions with source citations</text>
+</g></g>
+</svg>
